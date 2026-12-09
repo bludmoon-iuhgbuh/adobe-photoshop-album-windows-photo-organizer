@@ -1,0 +1,1 @@
+# adobe-photoshop-album-windows-photo-organizer
